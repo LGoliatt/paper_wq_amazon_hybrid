@@ -14,7 +14,7 @@ from sklearn.preprocessing import MinMaxScaler, PolynomialFeatures, MaxAbsScaler
 from sklearn.pipeline import Pipeline
 
 from sklearn.svm import SVR, LinearSVR
-from sklearn.linear_model import ElasticNet, Ridge, PassiveAggressiveRegressor, LogisticRegression, BayesianRidge, LinearRegression, Lasso
+from sklearn.linear_model import ElasticNet, Ridge, LogisticRegression, BayesianRidge, LinearRegression, Lasso
 from sklearn.neighbors import KNeighborsRegressor
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.ensemble import RandomForestRegressor, AdaBoostRegressor, GradientBoostingRegressor, BaggingRegressor, VotingRegressor
@@ -1443,7 +1443,9 @@ for run in range(run0, n_runs):
     random_seed=run*7+1001
 
     datasets = [
-        read_data_wq(target='Chl a [µg/l]', dataset="WQ", test_size=0.3, seed=random_seed,        type_dataset='expanded', plot=False),
+        read_data_wq(target='Chl a [µg/l]', dataset="WQ", 
+                     test_size=0.3, seed=random_seed,        
+                     type_dataset='original', plot=True),
        ]
     
     for dataset in datasets:#[:1]:
