@@ -1427,7 +1427,7 @@ import pylab as pl
 import os
 basename='pfoa__'
 #%%
-from read_data_pfoa         import *
+from read_data         import *
     
 #%%----------------------------------------------------------------------------   
 pd.options.display.float_format = '{:.3f}'.format
@@ -1443,7 +1443,7 @@ for run in range(run0, n_runs):
     random_seed=run*7+1001
 
     datasets = [
-        read_data_pfoa(target="Removal efficiency %", dataset="Removal Efficiency", test_size=0.3, seed=random_seed,        type_dataset='expanded', plot=False),
+        read_data_wq(target='Chl a [µg/l]', dataset="WQ", test_size=0.3, seed=random_seed,        type_dataset='expanded', plot=False),
        ]
     
     for dataset in datasets:#[:1]:

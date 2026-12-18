@@ -16,13 +16,13 @@ else:
 
 from sklearn.preprocessing import LabelEncoder
 
-dataset='RE'
-target_column='Removal efficiency %'
+dataset='WQ'
+target_column = 'Chl a [µg/l]'
 test_size=.8
 seed=1
 plot=True
 #%%
-def read_data_wq(target='Removal efficiency %', dataset=None,  test_size=None, seed=None, type_dataset='orginal', plot=False):
+def read_data_wq(target='Removal efficiency %', dataset=None,  test_size=None, seed=None, type_dataset='original', plot=False):
     #%% 
     fn='./data/RoBiMoTrop_hydrographical-profiles.csv'
     data = pd.read_csv(fn, header=41, sep='\t')
@@ -42,27 +42,15 @@ def read_data_wq(target='Removal efficiency %', dataset=None,  test_size=None, s
 
     data = data.dropna(subset=[target_column])
 
-    cols =[
-        #'Anode used', 'Cathode used', 
-        'spacing(cm)', 
-        #'Electrolyte used',
-           'electrolyte concentration (g/L)', 'initial pH', 'Temperature',
-           'initial con. mg/L', 'current density (mA/cm2)',
-           'electrolysis time (minutes)', 
-           #'water matrix', 
-           'Removal efficiency %',
-           ] 
+    cols =[#'Event', 'Area', 'Latitude', 'Longitude', 
+        'Altitude [m]', #'Date/Time',
+       'Season', 'Temp [°C]', 'pH', 'Depth water [m]', 'EC [µS/cm]',
+       'Turbidity [FNU]', 'O2 sat [%]', 'O2 [mg/l]', 
+       'Chl a [µg/l]',
+       'pH ([mV])', 'Ubat [V]'
+       ]
     if type_dataset == 'expanded':
-        cols =[
-           'Anode used', 'Cathode used', 
-           'spacing(cm)', 
-           'Electrolyte used',
-              'electrolyte concentration (g/L)', 'initial pH', 'Temperature',
-              'initial con. mg/L', 'current density (mA/cm2)',
-              'electrolysis time (minutes)', 
-              'water matrix', 
-              'Removal efficiency %',
-              ]  
+        cols = None  
         
     data=data[cols]
     # Define features (X) and target (y)

@@ -1,0 +1,181 @@
+digraph {
+	graph [center=true fontsize=18 label="Multilayered group method of data handling model
+ " labelloc=t]
+	OUTPUT [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+	{
+		"F0
+x0" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F1
+x1" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F2
+x2" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F3
+x3" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F4
+x4" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F5
+x5" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F6
+x6" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F7
+x7" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F8
+x8" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F9
+x9" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F10
+x10" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F11
+x11" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+		"F12
+x12" [color="#f89939" fillcolor="#ff9c34" fontcolor=white fontsize=12 rank=same style=filled]
+	}
+	{
+		"layer 0
+model 0" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 0
+model 1" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 0
+model 2" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 0
+model 3" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 0
+model 4" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 0
+model 5" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+	}
+	{
+		"layer 1
+model 0" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 1
+model 1" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 1
+model 2" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 1
+model 3" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 1
+model 4" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+	}
+	{
+		"layer 2
+model 0" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 2
+model 1" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 2
+model 2" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+	}
+	{
+		"layer 3
+model 0" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+		"layer 3
+model 1" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+	}
+	{
+		"layer 4
+model 0" [color="#cde8ef" fillcolor="#cde8ef" fontsize=10 shape=rect style=filled]
+	}
+	"F7
+x7" -> "layer 0
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F12
+x12" -> "layer 0
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F8
+x8" -> "layer 0
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F12
+x12" -> "layer 0
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F4
+x4" -> "layer 0
+model 2" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F12
+x12" -> "layer 0
+model 2" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F5
+x5" -> "layer 0
+model 3" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F8
+x8" -> "layer 0
+model 3" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F10
+x10" -> "layer 0
+model 4" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F12
+x12" -> "layer 0
+model 4" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F5
+x5" -> "layer 0
+model 5" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"F8
+x8" -> "layer 0
+model 5" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 1" -> "layer 1
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 3" -> "layer 1
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 1" -> "layer 1
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 3" -> "layer 1
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 0" -> "layer 1
+model 2" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 5" -> "layer 1
+model 2" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 2" -> "layer 1
+model 3" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 5" -> "layer 1
+model 3" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 3" -> "layer 1
+model 4" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 0
+model 4" -> "layer 1
+model 4" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 1
+model 0" -> "layer 2
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 1
+model 3" -> "layer 2
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 1
+model 1" -> "layer 2
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 1
+model 2" -> "layer 2
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 1
+model 2" -> "layer 2
+model 2" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 1
+model 4" -> "layer 2
+model 2" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 2
+model 0" -> "layer 3
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 2
+model 1" -> "layer 3
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 2
+model 0" -> "layer 3
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 2
+model 2" -> "layer 3
+model 1" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 3
+model 0" -> "layer 4
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 3
+model 1" -> "layer 4
+model 0" [color="#cde8ef" fillcolor="#3499cd" weight=1]
+	"layer 4
+model 0" -> OUTPUT [color="#cde8ef" fillcolor="#3499cd" weight=1]
+}

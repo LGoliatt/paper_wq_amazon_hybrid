@@ -1,0 +1,366 @@
+\documentclass{article}
+\usepackage[x11names, svgnames, rgb]{xcolor}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{snakes,arrows,shapes}
+\usepackage{amsmath}
+%
+%
+
+%
+
+%
+
+\begin{document}
+\pagestyle{empty}
+%
+%
+%
+
+\enlargethispage{100cm}
+% Start of code
+% \begin{tikzpicture}[anchor=mid,>=latex',line join=bevel,]
+\begin{tikzpicture}[>=latex',line join=bevel,]
+  \pgfsetlinewidth{1bp}
+%%
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (315.0bp,387.77bp) node {Self-organizing deep learning polynomial neural network};
+  \draw (315.0bp,367.77bp) node {};
+\end{scope}
+\begin{scope}
+  \pgfsetstrokecolor{black}
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,1.0,1.0};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (0.0bp,0.0bp) -- (0.0bp,406.17bp) -- (630.0bp,406.17bp) -- (630.0bp,0.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (315.0bp,387.77bp) node {Self-organizing deep learning polynomial neural network};
+  \draw (315.0bp,367.77bp) node {};
+\end{scope}
+\begin{scope}
+  \pgfsetstrokecolor{black}
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,1.0,1.0};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (0.0bp,0.0bp) -- (0.0bp,406.17bp) -- (630.0bp,406.17bp) -- (630.0bp,0.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (315.0bp,387.77bp) node {Self-organizing deep learning polynomial neural network};
+  \draw (315.0bp,367.77bp) node {};
+\end{scope}
+\begin{scope}
+  \pgfsetstrokecolor{black}
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,1.0,1.0};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (0.0bp,0.0bp) -- (0.0bp,406.17bp) -- (630.0bp,406.17bp) -- (630.0bp,0.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (315.0bp,387.77bp) node {Self-organizing deep learning polynomial neural network};
+  \draw (315.0bp,367.77bp) node {};
+\end{scope}
+\begin{scope}
+  \pgfsetstrokecolor{black}
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,1.0,1.0};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (0.0bp,0.0bp) -- (0.0bp,406.17bp) -- (630.0bp,406.17bp) -- (630.0bp,0.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (315.0bp,387.77bp) node {Self-organizing deep learning polynomial neural network};
+  \draw (315.0bp,367.77bp) node {};
+\end{scope}
+  \pgfsetcolor{black}
+  % Edge: F2
+x3 -> layer 0
+neuron 0
+linear
+  \definecolor{newcol}{rgb}{0.8,0.91,0.94};
+  \pgfsetcolor{newcol}
+  \draw [->] (102.62bp,310.26bp) .. controls (104.07bp,301.13bp) and (105.75bp,290.5bp)  .. (108.88bp,270.72bp);
+  % Edge: F2
+x3 -> layer 0
+neuron 1
+linear
+  \draw [->] (83.46bp,314.09bp) .. controls (74.792bp,303.47bp) and (63.845bp,290.06bp)  .. (47.921bp,270.55bp);
+  % Edge: F3
+x4 -> layer 0
+neuron 1
+linear
+  \draw [->] (28.419bp,309.82bp) .. controls (28.965bp,300.87bp) and (29.595bp,290.52bp)  .. (30.797bp,270.79bp);
+  % Edge: F4
+x5 -> layer 1
+neuron 1
+linear
+  \draw [->] (211.87bp,229.22bp) .. controls (205.19bp,219.85bp) and (197.09bp,208.5bp)  .. (183.93bp,190.04bp);
+  % Edge: F8
+x9 -> layer 0
+neuron 0
+linear
+  \draw [->] (156.72bp,313.25bp) .. controls (149.33bp,302.97bp) and (140.18bp,290.24bp)  .. (126.15bp,270.73bp);
+  % Edge: F8
+x9 -> layer 1
+neuron 0
+quadratic
+  \draw [->] (171.27bp,309.89bp) .. controls (170.56bp,287.12bp) and (166.82bp,252.12bp)  .. (152.0bp,226.0bp) .. controls (145.64bp,214.8bp) and (136.15bp,204.76bp)  .. (118.59bp,190.08bp);
+  % Edge: layer 0
+neuron 0
+linear -> layer 1
+neuron 1
+linear
+  \draw [->] (126.64bp,229.22bp) .. controls (133.56bp,219.85bp) and (141.94bp,208.5bp)  .. (155.57bp,190.04bp);
+  % Edge: layer 0
+neuron 1
+linear -> layer 1
+neuron 0
+quadratic
+  \draw [->] (46.131bp,229.22bp) .. controls (52.814bp,219.85bp) and (60.907bp,208.5bp)  .. (74.067bp,190.04bp);
+  % Edge: layer 1
+neuron 0
+quadratic -> layer 2
+neuron 0
+linear
+  \draw [->] (98.772bp,148.79bp) .. controls (103.24bp,140.61bp) and (108.52bp,130.96bp)  .. (118.3bp,113.07bp);
+  % Edge: layer 1
+neuron 1
+linear -> layer 2
+neuron 0
+linear
+  \draw [->] (159.23bp,148.79bp) .. controls (154.76bp,140.61bp) and (149.48bp,130.96bp)  .. (139.7bp,113.07bp);
+  % Edge: layer 2
+neuron 0
+linear -> OUTPUT
+  \draw [->] (129.0bp,71.689bp) .. controls (129.0bp,63.907bp) and (129.0bp,54.842bp)  .. (129.0bp,36.319bp);
+  % Node: F0
+x1
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (243.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (243.0bp,337.52bp) node {F0};
+  \draw (243.0bp,324.52bp) node {x1};
+\end{scope}
+  % Node: F1
+x2
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (315.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (315.0bp,337.52bp) node {F1};
+  \draw (315.0bp,324.52bp) node {x2};
+\end{scope}
+  % Node: F2
+x3
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (99.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (99.0bp,337.52bp) node {F2};
+  \draw (99.0bp,324.52bp) node {x3};
+\end{scope}
+  % Node: F3
+x4
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (27.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (27.0bp,337.52bp) node {F3};
+  \draw (27.0bp,324.52bp) node {x4};
+\end{scope}
+  % Node: F4
+x5
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (226.0bp,250.04bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (226.0bp,253.44bp) node {F4};
+  \draw (226.0bp,240.44bp) node {x5};
+\end{scope}
+  % Node: F5
+x6
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (387.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (387.0bp,337.52bp) node {F5};
+  \draw (387.0bp,324.52bp) node {x6};
+\end{scope}
+  % Node: F6
+x7
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (459.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (459.0bp,337.52bp) node {F6};
+  \draw (459.0bp,324.52bp) node {x7};
+\end{scope}
+  % Node: F7
+x8
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (531.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (531.0bp,337.52bp) node {F7};
+  \draw (531.0bp,324.52bp) node {x8};
+\end{scope}
+  % Node: F8
+x9
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (171.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (171.0bp,337.52bp) node {F8};
+  \draw (171.0bp,324.52bp) node {x9};
+\end{scope}
+  % Node: F9
+x10
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (603.0bp,334.12bp) ellipse (27.0bp and 24.08bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (603.0bp,337.52bp) node {F9};
+  \draw (603.0bp,324.52bp) node {x10};
+\end{scope}
+  % Node: layer 0
+neuron 0
+linear
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.8,0.91,0.94};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{0.8,0.91,0.94};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (143.0bp,270.54bp) -- (81.0bp,270.54bp) -- (81.0bp,229.54bp) -- (143.0bp,229.54bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (112.0bp,258.54bp) node {layer 0};
+  \draw (112.0bp,247.54bp) node {neuron 0};
+  \draw (112.0bp,236.54bp) node {linear};
+\end{scope}
+  % Node: layer 0
+neuron 1
+linear
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.8,0.91,0.94};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{0.8,0.91,0.94};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (63.0bp,270.54bp) -- (1.0bp,270.54bp) -- (1.0bp,229.54bp) -- (63.0bp,229.54bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (32.0bp,258.54bp) node {layer 0};
+  \draw (32.0bp,247.54bp) node {neuron 1};
+  \draw (32.0bp,236.54bp) node {linear};
+\end{scope}
+  % Node: layer 1
+neuron 0
+quadratic
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.8,0.91,0.94};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{0.8,0.91,0.94};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (120.5bp,190.0bp) -- (55.5bp,190.0bp) -- (55.5bp,149.0bp) -- (120.5bp,149.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (88.0bp,178.0bp) node {layer 1};
+  \draw (88.0bp,167.0bp) node {neuron 0};
+  \draw (88.0bp,156.0bp) node {quadratic};
+\end{scope}
+  % Node: layer 1
+neuron 1
+linear
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.8,0.91,0.94};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{0.8,0.91,0.94};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (201.0bp,190.0bp) -- (139.0bp,190.0bp) -- (139.0bp,149.0bp) -- (201.0bp,149.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (170.0bp,178.0bp) node {layer 1};
+  \draw (170.0bp,167.0bp) node {neuron 1};
+  \draw (170.0bp,156.0bp) node {linear};
+\end{scope}
+  % Node: layer 2
+neuron 0
+linear
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.8,0.91,0.94};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{0.8,0.91,0.94};
+  \pgfsetfillcolor{fillcol}
+  \filldraw (160.0bp,113.0bp) -- (98.0bp,113.0bp) -- (98.0bp,72.0bp) -- (160.0bp,72.0bp) -- cycle;
+  \definecolor{strokecol}{rgb}{0.0,0.0,0.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (129.0bp,101.0bp) node {layer 2};
+  \draw (129.0bp,90.0bp) node {neuron 0};
+  \draw (129.0bp,79.0bp) node {linear};
+\end{scope}
+  % Node: OUTPUT
+\begin{scope}
+  \definecolor{strokecol}{rgb}{0.97,0.6,0.22};
+  \pgfsetstrokecolor{strokecol}
+  \definecolor{fillcol}{rgb}{1.0,0.61,0.2};
+  \pgfsetfillcolor{fillcol}
+  \filldraw [opacity=1] (129.0bp,18.0bp) ellipse (43.18bp and 18.0bp);
+  \definecolor{strokecol}{rgb}{1.0,1.0,1.0};
+  \pgfsetstrokecolor{strokecol}
+  \draw (129.0bp,18.0bp) node {OUTPUT};
+\end{scope}
+%
+\end{tikzpicture}
+% End of code
+
+%
+\end{document}
+%
+
+
+
