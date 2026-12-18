@@ -72,9 +72,11 @@ count = len(arguments)
 #print ("Number of arguments: ", len(arguments))
 #print ("The arguments are: " , arguments)
 
-if len(arguments)>0:
-        run0 = int(arguments[1])
-        n_runs = run0
+if len(arguments)>=2:
+        run0, n_runs = int(arguments[0]), int(arguments[1])
+elif len(arguments)==1:
+        run0 = int(arguments[0])
+        n_runs = run0+1
 else:
     run0, n_runs = 0,30
 #%%----------------------------------------------------------------------------   
@@ -156,6 +158,11 @@ def model_base_evaluation(x, data_args, estimator_args,):
     
   elif flag=='run':
     model.fit(X_train_[:,ft], y_train_)
+    # estimadores caseiros (ELM etc.) ajustam sem atributo terminado
+    # em _, check_is_fitted reprova; marca manual apos ajuste real
+    if not any(k.endswith('_') and not k.startswith('__')
+               for k in vars(model)):
+        model.fitted_ = True
     if task=='regression' or task=='forecast' or 'classification':
         if n_samples_test==0:
             y_p  = cross_val_predict(model,X_train_[:,ft], y_train_, cv=cv, n_jobs=1)
@@ -1425,15 +1432,15 @@ from scipy.optimize import differential_evolution as de, shgo, dual_annealing
 import glob as gl
 import pylab as pl
 import os
-basename='pfoa__'
+basename='wq__'
 #%%
 from read_data         import *
     
 #%%----------------------------------------------------------------------------   
 pd.options.display.float_format = '{:.3f}'.format
 
-pop_size    = 20
-max_iter    = 30
+pop_size    = 16
+max_iter    = 25
 n_splits    = 5
 scoring     = 'neg_mean_squared_error'
 scoring     = 'neg_root_mean_squared_error'
@@ -1442,10 +1449,16 @@ boruta_feature_selection = False
 for run in range(run0, n_runs):
     random_seed=run*7+1001
 
+    esquemas = [('area', 'Site_1'), ('area', 'Site_2'),
+                ('area', 'Site_3'), ('area', 'Site_4'),
+                ('season', 'dry'), ('season', 'wet'),
+                ('temporal', None)]
     datasets = [
-        read_data_wq(target='Chl a [µg/l]', dataset="WQ", 
-                     test_size=0.3, seed=random_seed,        
-                     type_dataset='original', plot=True),
+        read_data_wq(target='Chl a [µg/l]', dataset="WQ",
+                     test_size=0.3, seed=random_seed,
+                     type_dataset='original', plot=False,
+                     scheme=scheme, heldout=heldout)
+        for scheme, heldout in esquemas
        ]
     
     for dataset in datasets:#[:1]:
@@ -1458,7 +1471,7 @@ for run in range(run0, n_runs):
         #for (target,y_train,y_test) in zip(dataset['target_names'], dataset['y_train'], dataset['y_test']):                        
         for tk, tn in enumerate(dataset['target_names']):
             print (tk, tn)
-            dataset_name = dataset['name']+'-'+tn
+            dataset_name = (dataset['name']+'-'+tn+'-'+dataset.get('scheme','area')+'-'+str(dataset.get('heldout','')))
             target                          = dataset['target_names'][tk]
             y_train, y_test                 = dataset['y_train'][tk], dataset['y_test'][tk]
             X_train, X_test                 = dataset['X_train'], dataset['X_test']
@@ -1627,9 +1640,9 @@ for run in range(run0, n_runs):
             #------------------------------------------------------------------         
             estimators=[             
                 ('EN'   ,  lb_en,  ub_en,  fun_en_fs, args, random_seed,),    # OK
-                ('ELM'  , lb_elm, ub_elm, fun_elm_fs, args, random_seed,),    # OK
+                #('ELM'  , lb_elm, ub_elm, fun_elm_fs, args, random_seed,),    # OK
                 ('SVM'  , lb_svm, ub_svm, fun_svm_fs, args, random_seed,),    # OK
-                ('RF'   ,  lb_rf,  ub_rf,  fun_rf_fs, args, random_seed,),    # OK
+                #('RF'   ,  lb_rf,  ub_rf,  fun_rf_fs, args, random_seed,),    # OK
                 ('XGB'  , lb_xgb, ub_xgb, fun_xgb_fs, args, random_seed,),    # OK
                 #
                 #('AB'   ,  lb_ab,  ub_ab,  fun_ab_fs, args, random_seed,),    # OK
