@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*
 import numpy as np
 import pandas as pd
+import matplotlib.pyplot as plt
 import seaborn as sns
 import pylab as pl    
 from sklearn.model_selection import train_test_split
@@ -106,8 +107,7 @@ def read_data_wq(target='Removal efficiency %', dataset=None,  test_size=None, s
         pl.savefig(dataset+'_heatmap_correlation'+'.png',  bbox_inches='tight', dpi=300)
         pl.show()
         
-        import matplotlib.pyplot as plt
-        import seaborn as sns
+       
         
         # def corrdot(*args, **kwargs):
         #     corr_r = args[0].corr(args[1], 'pearson')
