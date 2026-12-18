@@ -22,13 +22,13 @@ test_size=.8
 seed=1
 plot=True
 #%%
-def read_data_pfoa(target='Removal efficiency %', dataset=None,  test_size=None, seed=None, type_dataset='orginal', plot=False):
+def read_data_wq(target='Removal efficiency %', dataset=None,  test_size=None, seed=None, type_dataset='orginal', plot=False):
     #%% 
-    fn='./data/pfoa-data.csv'
-    data = pd.read_csv(fn)
+    fn='./data/RoBiMoTrop_hydrographical-profiles.csv'
+    data = pd.read_csv(fn, header=41, sep='\t')
     # Step 2: Preprocess the data
     # Check for missing values and drop rows with missing values in the target column
-    target_column = 'Removal efficiency %'
+    target_column = 'Chl a [µg/l]'
     if target_column not in data.columns:
         raise ValueError(f"Target column '{target_column}' not found in the dataset.")
 
